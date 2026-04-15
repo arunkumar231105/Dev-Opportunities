@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(powershell -Command \"Remove-Item -Path 'C:\\\\Users\\\\Arun Kumar.DESKTOP-1NHQSUD\\\\Desktop\\\\Dev Opportunities Pakistan\\\\node_modules' -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item -Path 'C:\\\\Users\\\\Arun Kumar.DESKTOP-1NHQSUD\\\\Desktop\\\\Dev Opportunities Pakistan\\\\package-lock.json' -Force -ErrorAction SilentlyContinue; Write-Host 'Cleaned'\")",
+      "Bash(npm run:*)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(node_modules/.bin/vite --version)",
+      "Bash(node_modules/.bin/vite build:*)",
+      "Bash(start /B node_modules/.bin/vite)",
+      "Bash(node_modules/.bin/vite)",
+      "Bash(powershell -Command \"Remove-Item -Path 'C:\\\\Users\\\\Arun Kumar.DESKTOP-1NHQSUD\\\\Desktop\\\\Dev Opportunities Pakistan\\\\dist' -Recurse -Force -ErrorAction SilentlyContinue; Write-Host 'Dist cleaned'\")",
+      "Bash(powershell -Command \"Remove-Item -Path 'C:\\\\Users\\\\Arun Kumar.DESKTOP-1NHQSUD\\\\Desktop\\\\Dev Opportunities Pakistan\\\\dist' -Recurse -Force\")",
+      "Bash(powershell -Command 'Get-ChildItem -Path $env:TEMP -Filter '\\\\''*.jpg'\\\\'' -Recurse -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 8 FullName, LastWriteTime')"
+    ]
+  }
+}
